@@ -144,11 +144,11 @@
 					"notebookPath": "/mediflow-repo/mediflow-adb-repo/Landing_to_Bronze",
 					"baseParameters": {
 						"source_system": {
-							"value": "@=activity('Read Table Details').output.firstRow.source_system",
+							"value": "@activity('Read Table Details').output.firstRow.source_system",
 							"type": "Expression"
 						},
 						"table_name": {
-							"value": "@=activity('Read Table Details').output.firstRow.bronze_table_name",
+							"value": "@activity('Read Table Details').output.firstRow.bronze_table_name",
 							"type": "Expression"
 						},
 						"landing_timestamp": {
@@ -185,7 +185,7 @@
 					"notebookPath": "/mediflow-repo/mediflow-adb-repo/Bronze_to_Silver",
 					"baseParameters": {
 						"table_name": {
-							"value": "@=activity('Read Table Details').output.firstRow.silver_table_name",
+							"value": "@activity('Read Table Details').output.firstRow.silver_table_name",
 							"type": "Expression"
 						},
 						"landing_timestamp": {
