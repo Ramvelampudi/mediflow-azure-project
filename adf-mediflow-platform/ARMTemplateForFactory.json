@@ -345,7 +345,7 @@
 									],
 									"userProperties": [],
 									"typeProperties": {
-										"message": "Inner pipeline failed",
+										"message": "The Gold notebook failed",
 										"errorCode": "500"
 									}
 								}
