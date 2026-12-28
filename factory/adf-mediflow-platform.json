@@ -1,0 +1,12 @@
+{
+	"name": "adf-mediflow-platform",
+	"properties": {
+		"globalParameters": {
+			"email_receipent": {
+				"type": "string",
+				"value": "ramvelampudi.de@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
